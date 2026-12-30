@@ -45,7 +45,78 @@ offensive research and blue-team analysis.
 ## 🧰 Tech Stack
 
 ```text
+```text
 Python 3
+├── pynput        → keyboard event hooks
+├── OpenCV        → webcam capture
+├── Pillow        → image processing
+├── PyAutoGUI     → screenshot engine
+├── Psutil        → system telemetry
+├── Pyperclip     → clipboard access
+├── Requests      → Telegram Bot API reporting
+├── PyWin32       → window context (Windows)
+└── Cryptography  → data handling utilities
+📁 Project Structure
+text
+
+
+
+ultimate-keylogger/
+│
+├── keylogger_v4_1.py   # Main framework — all monitoring modules
+├── requirements.txt    # Dependencies
+├── .gitignore          # Secrets & artifacts excluded
+└── README.md           # You are here
+🚀 Installation
+bash
+
+
+
+# Clone the repository
+git clone https://github.com/vishalparmar73847464-cpu/ultimate-keylogger.git
+cd ultimate-keylogger
+
+# Install dependencies
+pip install -r requirements.txt
+⚙️ Configuration
+Telegram reporting is configured via placeholder variables in the source:
+
+python
+
+
+
+TELEGRAM_TOKEN = "PASTE_YOUR_BOT_TOKEN_HERE"
+CHAT_ID        = "PASTE_YOUR_CHAT_ID_HERE"
+🔒 Security Note: Never commit real API tokens, credentials, or secrets to a public repository. Use environment variables in production research setups.
+
+🧪 Research Focus
+This project is designed for studying:
+
+🖥️ Endpoint monitoring & activity-tracking concepts
+⌨️ Low-level keyboard-event handling in Python
+📊 Process & system telemetry collection
+🎥 Multimedia capture APIs (screen + camera)
+🧵 Concurrent programming / Python threading patterns
+📡 Telegram Bot API integration & multipart uploads
+🛡️ Defensive analysis — IOC extraction, detection engineering & keylogger behavior signatures
+📌 Version History
+v4.1 (current)
+✅ Improved Telegram Bot API integration
+✅ Improved pynput key parsing & special-key handling
+✅ Multipart media upload handling
+✅ Module-level exception isolation
+✅ Screenshot & webcam handling improvements
+⚠️ Disclaimer
+This project is intended strictly for authorized cybersecurity research, education, and controlled security testing.
+
+Do NOT use this software to monitor, capture, or collect information from any system or user without explicit written authorization. Unauthorized monitoring may be illegal under applicable laws.
+
+The author assumes no responsibility for misuse of this project.
+
+👨‍💻 Author
+Vishal Infosec Cybersecurity Research • Ethical Hacking • Security Tools
+
+⭐ If this project helps your security research, consider starring the repository! ⭐Python 3
 ├── pynput        → keyboard event hooks
 ├── OpenCV        → webcam capture
 ├── Pillow        → image processing
