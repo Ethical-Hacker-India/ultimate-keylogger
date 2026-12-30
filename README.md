@@ -1,52 +1,29 @@
-<div align="center">
-
 # 🎓 ULTIMATE KEYLOGGER v4.1
 
 **Advanced Cybersecurity Research & Monitoring Framework**
 
-A Python-based security research toolkit for studying keyboard-event monitoring,
-endpoint telemetry, and defensive detection techniques in **authorized environments**.
-
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
-![Version](https://img.shields.io/badge/Version-4.1-green)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey)
-![License](https://img.shields.io/badge/License-Educational%20Use-red)
-
-</div>
-
----
+A Python-based security research toolkit for studying keyboard-event monitoring, endpoint telemetry, and defensive detection techniques in authorized environments.
 
 ## 📖 Overview
 
-**ULTIMATE KEYLOGGER v4.1** is a modular Python framework built for cybersecurity
-researchers to understand how endpoint activity monitoring works — and how
-defenders can detect it. Each module runs independently in its own thread with
-full exception isolation, making it a clean reference implementation for both
-offensive research and blue-team analysis.
-
----
+ULTIMATE KEYLOGGER v4.1 is a modular Python framework built for cybersecurity researchers to understand how endpoint activity monitoring works — and how defenders can detect it. Each module runs independently in its own thread with full exception isolation, making it a clean reference implementation for both offensive research and blue-team analysis.
 
 ## ⚡ Features
 
 | Module | Description |
 |---|---|
-| ⌨️ **Keyboard Monitoring** | Real-time keyboard event capture via `pynput` with improved key parsing (v4.1) |
-| 🪟 **Window Context** | Associates captured events with the active window title |
-| 📸 **Screenshots** | Periodic screen capture using `PyAutoGUI` + `Pillow` |
-| 🎥 **Webcam Capture** | Camera capture module powered by OpenCV |
-| 📋 **Clipboard Monitor** | Clipboard activity tracking via `pyperclip` |
-| 💻 **System Telemetry** | Host, user, CPU, RAM and runtime stats via `psutil` |
-| 📡 **Telegram Reporting** | Remote reporting through the Telegram Bot API with multipart media upload (v4.1) |
-| 🧵 **Multithreading** | Independent, non-blocking monitoring threads |
-| 🛡️ **Error Isolation** | Module-level exception handling — one failure never kills the engine |
-
----
+| ⌨️ Keyboard Monitoring | Real-time keyboard event capture via pynput with improved key parsing (v4.1) |
+| 🪟 Window Context | Associates captured events with the active window title |
+| 📸 Screenshots | Periodic screen capture using PyAutoGUI + Pillow |
+| 🎥 Webcam Capture | Camera capture module powered by OpenCV |
+| 📋 Clipboard Monitor | Clipboard activity tracking via pyperclip |
+| 💻 System Telemetry | Host, user, CPU, RAM and runtime stats via psutil |
+| 📡 Telegram Reporting | Remote reporting through the Telegram Bot API with multipart media upload (v4.1) |
+| 🧵 Multithreading | Independent, non-blocking monitoring threads |
+| 🛡️ Error Isolation | Module-level exception handling — one failure never kills the engine |
 
 ## 🧰 Tech Stack
 
-```text
-```text
-Python 3
 ├── pynput        → keyboard event hooks
 ├── OpenCV        → webcam capture
 ├── Pillow        → image processing
