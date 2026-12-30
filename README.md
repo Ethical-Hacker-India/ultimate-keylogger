@@ -1,32 +1,74 @@
-# 🛡️ 403 Bypass
+🎓 ULTIMATE KEYLOGGER v4.1
+Cybersecurity Research Keylogger
+A Python-based cybersecurity research project created to study keyboard-event monitoring, endpoint activity, system telemetry, and security monitoring techniques in authorized environments.
 
-**403 Bypass & Web Reconnaissance Tool**
+⚡ Features
+Module	Description
+⌨️ Keyboard Monitoring	Captures keyboard events for security research
+🪟 Window Context	Associates events with the active window
+📸 Screenshots	Periodic screen capture functionality
+🎥 Webcam	Camera capture module
+📋 Clipboard	Clipboard activity monitoring
+💻 System Info	Host, user, CPU, RAM and runtime information
+📡 Telegram API	Remote notification/reporting integration
+🧵 Multithreading	Independent monitoring modules
+🛡️ Error Isolation	Module-level exception handling
+🧰 Tech Stack
+Python 3
+├── pynput
+├── OpenCV
+├── Pillow
+├── PyAutoGUI
+├── Psutil
+├── Pyperclip
+├── Requests
+├── PyWin32
+└── Cryptography
+📁 Project Structure
+ultimate-keylogger/
+│
+├── keylogger_v4_1.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+🚀 Installation
+git clone https://github.com/vishalparmar73847464-cpu/ultimate-keylogger.git
+cd ultimate-keylogger
+pip install -r requirements.txt
+⚙️ Configuration
+Telegram configuration is defined using placeholders:
 
-A Go-based security research tool that automates different techniques to bypass 40X access controls. CLI for Windows, Linux, and macOS, plus a web UI for iPhone and remote use.
+TELEGRAM_TOKEN = "PASTE_YOUR_BOT_TOKEN_HERE"
+CHAT_ID = "PASTE_YOUR_CHAT_ID_HERE"
+Do not commit real API tokens, credentials, or secrets to a public repository.
 
-## ⚡ Features
+🧪 Research Focus
+This project can be used to study:
 
-| Module | Description |
-|---|---|
-| 🔓 22 Bypass Techniques | Verbs, path-case, headers, endpaths, midpaths, double-encoding, unicode, HTTP versions, parser tricks, and more |
-| 🌐 IP Spoofing Headers | `X-Forwarded-For`, `X-Real-IP`, `X-Originating-IP`, `X-Client-IP` |
-| 🧩 Custom Headers | Repeatable `-H` flag for arbitrary headers |
-| 🔀 Method Override | `X-HTTP-Method-Override` and raw HTTP techniques |
-| 🕵️ Proxy Support | Route requests through Burp or any HTTP proxy |
-| ⏱️ Rate-Limit Handling | Automatic halt on 429, retries with backoff |
-| 📊 Output Formats | Table, JSON, JSONL, and file output |
-| 📱 Web UI | Built-in server for iPhone / remote scanning |
-| 🧵 Concurrency Control | Configurable max goroutines |
-| 🎯 Auto-Calibration | Smart baseline comparison to filter noise |
+Endpoint monitoring concepts
+Keyboard-event handling
+Process and system telemetry
+Multimedia capture APIs
+Python threading
+Telegram Bot API integration
+Security monitoring and detection
+Defensive analysis of keylogger behavior
+📌 Version
+ULTIMATE KEYLOGGER v4.1
 
-## 🧰 Tech Stack
+v4.1
+Improved Telegram integration
+Improved pynput key parsing
+Multipart media upload handling
+Module-level exception isolation
+Screenshot and webcam handling improvements
+⚠️ Disclaimer
+This project is intended only for authorized cybersecurity research, educational purposes, and controlled security testing.
 
-Go 1.24
+Do not use this software to monitor, capture, or collect information from systems or users without explicit authorization. The author is not responsible for misuse of this project.
 
-├── cobra
-├── viper
-├── fatih/color
-├── goccm
-└── golang.org/x/term
+👨‍💻 Author
+Vishal Infosec
+Cybersecurity Research • Ethical Hacking • Security Tools
 
-## 📁 Project Structure
+⭐ If you find the project useful fo
